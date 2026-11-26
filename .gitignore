@@ -1,0 +1,17 @@
+# OS & System
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+*.key
+*.pem
+
+# Python / Node / Build Artifacts
+__pycache__/
+*.py[cod]
+venv/
+node_modules/
+dist/
+build/
+*.log
